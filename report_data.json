@@ -2788,5 +2788,23 @@
     "title": "Towards scalable manufacturing of laminated Perovskite solar cells through automated rolling and Bayesian optimization",
     "date": "Fri, 27 No",
     "url": "https://www.nature.com/articles/s44334-026-00121-9"
+  },
+  {
+    "source": "Nature",
+    "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
+    "date": "Sat, 28 No",
+    "url": "https://www.nature.com/articles/s41524-026-02342-0"
+  },
+  {
+    "source": "Nature",
+    "title": "Interpretable machine learning for compressive strength prediction of concrete containing volcanic materials",
+    "date": "Sat, 28 No",
+    "url": "https://www.nature.com/articles/s41598-026-82181-7"
+  },
+  {
+    "source": "Nature",
+    "title": "Optimization and predictive quantification of compressive strength of lightweight foamed sustainable concrete using data-driven supervised machine learning algorithms",
+    "date": "Sat, 28 No",
+    "url": "https://www.nature.com/articles/s41598-026-81779-1"
   }
 ]
