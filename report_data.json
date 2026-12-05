@@ -2866,5 +2866,17 @@
     "title": "Introducing physics-informed generative models for targeting structural novelty in the exploration of chemical space",
     "date": "Thu, 3 Dec",
     "url": "https://www.nature.com/articles/s41524-026-02317-1"
+  },
+  {
+    "source": "OpenAlex",
+    "title": "The Gda\u0144sk University of Technology Contribution to the Discovery of New Superconducting Materials",
+    "date": "2026-12-03",
+    "url": "https://doi.org/10.12693/aphyspola.150.s175"
+  },
+  {
+    "source": "Nature",
+    "title": "Residual velocity prediction of projectile after perforating concrete structures using a machine learning algorithm",
+    "date": "Fri, 4 Dec",
+    "url": "https://www.nature.com/articles/s41598-026-82673-6"
   }
 ]
