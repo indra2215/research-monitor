@@ -2986,5 +2986,17 @@
     "title": "Substitution-Based Analysis of Structural Novelty for Generative Models of Materials",
     "date": "Thu, 17 De",
     "url": "https://www.nature.com/articles/s41524-026-02417-y"
+  },
+  {
+    "source": "Nature",
+    "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores",
+    "date": "Fri, 18 De",
+    "url": "https://www.nature.com/articles/s43588-026-01077-8"
+  },
+  {
+    "source": "Nature",
+    "title": "Physics-informed data augmentation and leakage-free deep learning for supercapacitor capacitance prediction from small experimental datasets",
+    "date": "Fri, 18 De",
+    "url": "https://www.nature.com/articles/s41598-026-76458-0"
   }
 ]
